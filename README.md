@@ -1,10 +1,26 @@
-- 👋 Hi, I’m @jav201
-- 👀 I’m interested in Machine Learning
-- 🌱 I’m currently learning Data Structures and algorithms
-- 💞️ I’m looking to collaborate on wahtever comes along
-- 📫 How to reach me ... javgranados@gmail.com
+### Hi, I'm Javier Granados
 
-<!---
-jav201/jav201 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+**AI Solutions Engineer** — I take AI from prototype to production, where the demo
+meets real data, real constraints, and a real customer who needs it to work.
+
+- 🎓 M.Sc. Applied AI — Tec de Monterrey (2024)
+- 🛠️ 13+ years building software where failure is expensive: DO-178C Level A/B
+  aviation systems (GE Aviation, Edison Engineering Development Program) and
+  safety-sensitive automotive software (ZF Group)
+- 🧮 Instructor in Discrete Mathematics, Statistics and Linear Algebra @ Tec de Monterrey
+- 🔭 Focus: Forward Deployed / Solutions Engineering · RAG · agentic systems · applied LLMs
+- 🌎 Based in Monterrey, MX · open to LATAM-remote & US-contractor roles
+
+---
+
+#### Featured
+
+<!-- Reemplazar con el repo showcase cuando exista -->
+- **[Showcase repo — coming soon]** — production-grade RAG / AI solution (link pending)
+
+#### Stack
+`Python` · `LLMs / RAG` · `LangChain / LangGraph` · `TensorFlow` · `vector DBs` ·
+`MCP / Composio` · `data ETL` · `solution architecture`
+
+#### Reach me
+📧 javgranados@gmail.com · 💼 [LinkedIn](https://linkedin.com/in/javier-granados-ai)
